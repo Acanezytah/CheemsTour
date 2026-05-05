@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CheemsTour</string>
+    <string name="ViewMap">View Map</string>
+    <string name="form_name">Name</string>
+    <string name="form_city">City</string>
+    <string name="form_save">Save</string>
+
+</resources>
